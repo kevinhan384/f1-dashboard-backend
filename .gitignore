@@ -1,0 +1,9 @@
+backend/__pycache__/
+
+venv/
+
+visualizations/__pycache__/
+visualizations/cache/
+visualizations/fastf1_http_cache.sqlite
+
+.DS_Store
